@@ -8,7 +8,7 @@ Astrofotografía de paisaje para Mac: Vía Láctea, circumpolares, time lapse y 
 - macOS 13 o posterior (la selección automática del cielo necesita macOS 15)
 - Apple Silicon (Intel sin probar)
 
-**[Descargar](https://github.com/fromerocuevas-bit/Astroterra/releases/latest)** · [Página](https://astroterra.org/) · [Ayuda](https://apps.fromerocuevas.com/astroterra/guia.html)
+**[Descargar](https://github.com/fromerocuevas-bit/Astroterra/releases/latest)** · [Página](https://astroterra.org/) · [Ayuda](https://astroterra.org/guia.html)
 
 ¿Has encontrado un fallo? Escribe a fromerocuevas@fromerocuevas.com. Contestaré tan pronto como pueda.
 
