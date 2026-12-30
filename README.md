@@ -10,6 +10,6 @@ Astrofotografía de paisaje para Mac: Vía Láctea, circumpolares, time lapse y 
 
 **[Descargar](https://github.com/fromerocuevas-bit/Astroterra/releases/latest)** · [Página](https://astroterra.org/) · [Ayuda](https://astroterra.org/guia.html)
 
-¿Has encontrado un fallo? Escribe a fromerocuevas@fromerocuevas.com. Contestaré tan pronto como pueda.
+¿Has encontrado un fallo? Escríbeme desde el [formulario de contacto](https://fromerocuevas.com/contacto/). Contestaré tan pronto como pueda.
 
 © 2026 F. Romero Cuevas · [Licencia](LICENCIA.md)
