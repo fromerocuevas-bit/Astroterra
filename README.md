@@ -8,7 +8,7 @@
 
 Astrofotografía de paisaje para Mac, de la tarjeta a la foto terminada.
 
-![Versión](https://img.shields.io/badge/versión-0.92_beta-e8b668) ![macOS](https://img.shields.io/badge/macOS-13_o_posterior-1b1f27) ![Precio](https://img.shields.io/badge/precio-gratis-2ea44f)
+![Versión](https://img.shields.io/badge/versión-0.93_beta-e8b668) ![macOS](https://img.shields.io/badge/macOS-13_o_posterior-1b1f27) ![Precio](https://img.shields.io/badge/precio-gratis-2ea44f)
 
 **[⬇️ Descargar](https://github.com/fromerocuevas-bit/Astroterra/releases/latest)** · **[🌐 astroterra.org](https://astroterra.org/)** · **[📖 Guía](https://astroterra.org/guia.html)**
 
@@ -34,6 +34,8 @@ Astrofotografía de paisaje para Mac, de la tarjeta a la foto terminada.
 ## 💻 Requisitos
 
 macOS 13 o posterior (la selección automática del cielo necesita macOS 15). Apple Silicon (Intel sin probar).
+
+RAW: los que admita tu versión de macOS y, si no puede con alguno, lo abre con LibRaw.
 
 ---
 
